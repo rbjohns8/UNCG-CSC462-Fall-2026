@@ -1,0 +1,19 @@
+16-bit logical address
+Page size = 16 bytes = 2^4 bytes
+
+m = 16   (address width)
+n = 4    (page offset width)
+m-n = 12 (page number width)
+
+Logical Address:
+0000 0000 1101 1001
+  Page Number | Page Offset
+
+Page Number: 0000 0000 1101 = 13
+Page Offset: 1001 = 9
+
+Page table lookup:
+Frame Number: 0000 0001 0001
+
+Physical Address:
+0000 0001 0001 1001
